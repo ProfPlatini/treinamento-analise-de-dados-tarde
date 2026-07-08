@@ -16,4 +16,5 @@ Todas as análises realizadas, foram extraídas com base em informações retorn
 Para visualização gráfica, utilizamos o *SEABORN*.
 Os códigos seguem a proposta de clean-code e estão adequados ao **PEP 8**.
 
+
 Autor: [ProfPlatini](https://www.github.com/ProfPlatini)
